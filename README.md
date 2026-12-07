@@ -609,9 +609,25 @@ erDiagram
 
 Microsoft Power BI is used to transform the prepared datasets into interactive visual reports.
 
-### Power BI Dashboard Preview
+### Power BI Dashboard Screenshots
 
-![Smart City Traffic and Road Safety Analytics System](images/powerbi_dashboard.png)
+#### 1. Main Dashboard
+![Main Dashboard](images/powerbi_dashboard.png)
+
+#### 2. Accident Analysis
+![Accident Analysis](images/accident_analysis.png)
+
+#### 3. Traffic Analysis
+![Traffic Analysis](images/traffic_analysis.png)
+
+#### 4. Road Infrastructure Analysis
+![Road Infrastructure](images/infrastructure_analysis.png)
+
+#### 5. Weather Analysis
+![Weather Analysis](images/weather_analysis.png)
+
+
+
 
 
 ### Dashboard Objectives
