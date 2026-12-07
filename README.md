@@ -613,7 +613,7 @@ Microsoft Power BI is used to transform the prepared datasets into interactive v
 
 #### 1. Main Dashboard
 
-![Main Dashboard](./images/powerbi_dashboard.png)
+![Main Dashboard](images/powerbi_dashboard.png)
 
 #### 2. Accident Analysis
 
