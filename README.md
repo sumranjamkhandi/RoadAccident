@@ -619,6 +619,43 @@ Microsoft Power BI is used to transform the prepared datasets into interactive v
 - Monitor road infrastructure conditions.
 - Analyse traffic violation categories.
 - Explore weather-related road safety patterns.
+- 
+# 📊 Project Dashboards
+
+## 1. Power BI Dashboard
+
+The Power BI dashboard provides interactive visualizations
+for analysing traffic patterns, road accidents and road safety.
+
+![Power BI Dashboard](images/powerbi_dashboard.png)
+
+## 2. Streamlit Web Application
+
+The Streamlit application provides interactive data
+exploration, dynamic filtering and analytical visualizations.
+
+![Streamlit Dashboard](images/streamlit_dashboard.png)
+
+## 3. Accident Analysis
+
+![Accident Analysis](images/accident_analysis.png)
+
+## 4. Traffic Analysis
+
+![Traffic Analysis](images/traffic_analysis.png)
+
+## 5. Road Infrastructure Analysis
+
+![Road Infrastructure](images/infrastructure_analysis.png)
+
+## 6. Weather Analysis
+
+![Weather Analysis](images/weather_analysis.png)
+
+## 7. Risk Prediction
+
+![Risk Prediction](images/risk_prediction.png)
+
 
 ### Recommended Dashboard Components
 
