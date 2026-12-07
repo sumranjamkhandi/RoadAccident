@@ -609,6 +609,11 @@ erDiagram
 
 Microsoft Power BI is used to transform the prepared datasets into interactive visual reports.
 
+### Power BI Dashboard Preview
+
+![Smart City Traffic and Road Safety Analytics System](images/powerbi_dashboard.png)
+
+
 ### Dashboard Objectives
 
 - Monitor accident records.
@@ -620,41 +625,8 @@ Microsoft Power BI is used to transform the prepared datasets into interactive v
 - Analyse traffic violation categories.
 - Explore weather-related road safety patterns.
 - 
-# 📊 Project Dashboards
 
-## 1. Power BI Dashboard
 
-The Power BI dashboard provides interactive visualizations
-for analysing traffic patterns, road accidents and road safety.
-
-![Power BI Dashboard](images/powerbi_dashboard.png)
-
-## 2. Streamlit Web Application
-
-The Streamlit application provides interactive data
-exploration, dynamic filtering and analytical visualizations.
-
-![Streamlit Dashboard](images/streamlit_dashboard.png)
-
-## 3. Accident Analysis
-
-![Accident Analysis](images/accident_analysis.png)
-
-## 4. Traffic Analysis
-
-![Traffic Analysis](images/traffic_analysis.png)
-
-## 5. Road Infrastructure Analysis
-
-![Road Infrastructure](images/infrastructure_analysis.png)
-
-## 6. Weather Analysis
-
-![Weather Analysis](images/weather_analysis.png)
-
-## 7. Risk Prediction
-
-![Risk Prediction](images/risk_prediction.png)
 
 
 ### Recommended Dashboard Components
@@ -903,7 +875,7 @@ flowchart LR
     S <-->|"Environmental Data"| D5
 ```
 
-## 18. Key Analytical Areas
+## 15. Key Analytical Areas
 
 The project focuses on the following analytical areas:
 
@@ -945,7 +917,7 @@ The project focuses on the following analytical areas:
 
 ---
 
-## 19. Project Limitations
+## 16. Project Limitations
 
 1. The five datasets are synthetic and are not official government traffic records.
 2. The analytical results depend on the quality and completeness of the input datasets.
@@ -956,7 +928,7 @@ The project focuses on the following analytical areas:
 
 ---
 
-## 20. Future Enhancements
+## 17. Future Enhancements
 
 The project can be extended through the following improvements:
 
@@ -973,7 +945,7 @@ The project can be extended through the following improvements:
 
 ---
 
-## 21. Conclusion
+## 18. Conclusion
 
 The Smart City Traffic and Road Safety Analytics System demonstrates how multiple traffic-related datasets can be processed, analysed and visualized using data analytics technologies.
 
@@ -985,7 +957,7 @@ The project demonstrates the practical application of data cleaning, exploratory
 
 ---
 
-## 22. Project Information
+## 19. Project Information
 
 | Field | Details |
 |---|---|
