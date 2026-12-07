@@ -964,18 +964,6 @@ The project demonstrates the practical application of data cleaning, exploratory
 | Total Records | 10,000 |
 
 ---
-
-## 23. Author and Project Links
-
-**Developed as an academic data analytics project.**
-
-- Developer: [Your Name]
-- GitHub Repository: [Add Your GitHub Repository URL]
-- Project Demonstration: [Add Your Streamlit URL if deployed]
-- Project Documentation: README.md
-
----
-
 ### Acknowledgement
 
 This project was developed for academic learning and demonstration of practical data analytics techniques, including data preprocessing, database management, exploratory analysis, interactive visualization and predictive modelling.
